@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "quickinventory",
+  "version": "${version}",
+  "name": "QuickInventory",
+  "description": "Quickly move all items between your inventory and the container you are looking at.",
+  "authors": ["Basu"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.basubasuexe.quickinventory.QuickInventoryClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
